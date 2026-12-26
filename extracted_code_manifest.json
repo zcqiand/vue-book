@@ -195,7 +195,7 @@
     "title": "代码清单5-1: vite.config.ts 配置（create-vue 脚手架默认生成内容）",
     "lang": "typescript",
     "chapter_file": "chapter-005.md",
-    "line": 125,
+    "line": 123,
     "extracted_file": "src\\代码清单5-1_ vite.config.ts 配置（create-vue 脚手架默认生成内容）.ts",
     "source": null
   },
@@ -203,7 +203,7 @@
     "title": "代码清单5-2: vite.config.ts 开发服务器配置示例（本书补充，脚手架默认不生成）",
     "lang": "typescript",
     "chapter_file": "chapter-005.md",
-    "line": 149,
+    "line": 147,
     "extracted_file": "src\\代码清单5-2_ vite.config.ts 开发服务器配置示例（本书补充，脚手架默认不生成）.ts",
     "source": null
   },
@@ -211,7 +211,7 @@
     "title": "代码清单5-3: main.ts 应用入口（createApp + Router + Pinia 链式启动）",
     "lang": "typescript",
     "chapter_file": "chapter-005.md",
-    "line": 188,
+    "line": 184,
     "extracted_file": "src\\代码清单5-3_ main.ts 应用入口（createApp + Router + Pinia 链式启动）.ts",
     "source": null
   },
@@ -219,7 +219,7 @@
     "title": "代码清单5-4: App.vue 根组件（RouterView 路由出口与全局布局）",
     "lang": "vue",
     "chapter_file": "chapter-005.md",
-    "line": 211,
+    "line": 207,
     "extracted_file": "src\\代码清单5-4_ App.vue 根组件（RouterView 路由出口与全局布局）.vue",
     "source": null
   },
@@ -443,7 +443,7 @@
     "title": "代码清单8-2: vite.config.ts注册Tailwind插件",
     "lang": "ts",
     "chapter_file": "chapter-008.md",
-    "line": 130,
+    "line": 128,
     "extracted_file": "src\\代码清单8-2_ vite.config.ts注册Tailwind插件.ts",
     "source": null
   },
@@ -451,7 +451,7 @@
     "title": "代码清单8-3: src/assets/main.css引入tailwindcss",
     "lang": "css",
     "chapter_file": "chapter-008.md",
-    "line": 152,
+    "line": 150,
     "extracted_file": "src\\代码清单8-3_ src_assets_main.css引入tailwindcss.css",
     "source": null
   },
@@ -459,7 +459,7 @@
     "title": "代码清单8-4: 用Tailwind工具类拼出卡片组件",
     "lang": "vue",
     "chapter_file": "chapter-008.md",
-    "line": 184,
+    "line": 182,
     "extracted_file": "src\\代码清单8-4_ 用Tailwind工具类拼出卡片组件.vue",
     "source": null
   },
@@ -467,7 +467,7 @@
     "title": "代码清单8-5: 响应式网格——移动端单列、中屏双列、桌面三列",
     "lang": "vue",
     "chapter_file": "chapter-008.md",
-    "line": 221,
+    "line": 219,
     "extracted_file": "src\\代码清单8-5_ 响应式网格——移动端单列、中屏双列、桌面三列.vue",
     "source": null
   },
@@ -475,7 +475,7 @@
     "title": "代码清单8-6: 入口CSS启用class策略暗色模式",
     "lang": "css",
     "chapter_file": "chapter-008.md",
-    "line": 251,
+    "line": 249,
     "extracted_file": "src\\代码清单8-6_ 入口CSS启用class策略暗色模式.css",
     "source": null
   },
@@ -483,7 +483,7 @@
     "title": "代码清单8-7: 带响应式与暗色模式的内容区容器",
     "lang": "vue",
     "chapter_file": "chapter-008.md",
-    "line": 261,
+    "line": 259,
     "extracted_file": "src\\代码清单8-7_ 带响应式与暗色模式的内容区容器.vue",
     "source": null
   },
@@ -491,7 +491,7 @@
     "title": "代码清单8-8: App.vue组合响应式网格与暗色模式切换",
     "lang": "vue",
     "chapter_file": "chapter-008.md",
-    "line": 339,
+    "line": 337,
     "extracted_file": "src\\代码清单8-8_ App.vue组合响应式网格与暗色模式切换.vue",
     "source": null
   },
@@ -587,7 +587,7 @@
     "title": "代码清单10-4: ref与reactive在对象整体替换上的取舍对比",
     "lang": "vue",
     "chapter_file": "chapter-010.md",
-    "line": 233,
+    "line": 231,
     "extracted_file": "src\\代码清单10-4_ ref与reactive在对象整体替换上的取舍对比.vue",
     "source": null
   },
@@ -595,7 +595,7 @@
     "title": "代码清单10-5: 反例——script中忘.value导致计数不生效（先错后对）",
     "lang": "vue",
     "chapter_file": "chapter-010.md",
-    "line": 295,
+    "line": 293,
     "extracted_file": "src\\代码清单10-5_ 反例——script中忘.value导致计数不生效（先错后对）.vue",
     "source": null
   },
@@ -603,7 +603,7 @@
     "title": "代码清单10-6: 实战——ref包对象实现用户整体切换",
     "lang": "vue",
     "chapter_file": "chapter-010.md",
-    "line": 343,
+    "line": 341,
     "extracted_file": "src\\代码清单10-6_ 实战——ref包对象实现用户整体切换.vue",
     "source": null
   },
@@ -2243,7 +2243,7 @@
     "title": "代码清单32-2：生产环境 Nginx 反向代理 /api + SPA fallback",
     "lang": "nginx",
     "chapter_file": "chapter-032.md",
-    "line": 103,
+    "line": 101,
     "extracted_file": "src\\代码清单32-2：生产环境 Nginx 反向代理 _api + SPA fallback.conf",
     "source": null
   },
@@ -2251,7 +2251,7 @@
     "title": "代码清单32-3：useUserStore（Pinia setup store）管理登录态",
     "lang": "typescript",
     "chapter_file": "chapter-032.md",
-    "line": 152,
+    "line": 150,
     "extracted_file": "src\\代码清单32-3：useUserStore（Pinia setup store）管理登录态.ts",
     "source": null
   },
@@ -2259,7 +2259,7 @@
     "title": "代码清单32-4：axios 实例 + 请求/响应拦截器与 useHttp Composable",
     "lang": "typescript",
     "chapter_file": "chapter-032.md",
-    "line": 248,
+    "line": 246,
     "extracted_file": "src\\代码清单32-4：axios 实例 + 请求_响应拦截器与 useHttp Composable.ts",
     "source": null
   },
@@ -2267,7 +2267,7 @@
     "title": "代码清单32-5：src/composables/useHttp.ts",
     "lang": "typescript",
     "chapter_file": "chapter-032.md",
-    "line": 327,
+    "line": 325,
     "extracted_file": "src\\代码清单32-5：src_composables_useHttp.ts.ts",
     "source": null
   },
@@ -2275,7 +2275,7 @@
     "title": "代码清单32-6：登录页组件 LoginView.vue",
     "lang": "vue",
     "chapter_file": "chapter-032.md",
-    "line": 360,
+    "line": 358,
     "extracted_file": "src\\代码清单32-6：登录页组件 LoginView.vue.vue",
     "source": null
   },
@@ -2283,7 +2283,7 @@
     "title": "代码清单32-7：fetch 版本包装函数（对照说明）",
     "lang": "typescript",
     "chapter_file": "chapter-032.md",
-    "line": 504,
+    "line": 502,
     "extracted_file": "src\\代码清单32-7：fetch 版本包装函数（对照说明）.ts",
     "source": null
   },
@@ -2291,16 +2291,16 @@
     "title": "代码清单32-8：为真实后端配置开发代理",
     "lang": "typescript",
     "chapter_file": "chapter-032.md",
-    "line": 604,
+    "line": 602,
     "extracted_file": "src\\代码清单32-8：为真实后端配置开发代理.ts",
     "source": null
   },
   {
-    "title": "代码清单32-9：用 MSW handlers 固化接口契约",
-    "lang": "typescript",
+    "title": "代码清单32-9：教学桩后端 stub-server.mjs（node:http，零依赖）",
+    "lang": "javascript",
     "chapter_file": "chapter-032.md",
     "line": 624,
-    "extracted_file": "src\\代码清单32-9：用 MSW handlers 固化接口契约.ts",
+    "extracted_file": "src\\代码清单32-9：教学桩后端 stub-server.mjs（node_http，零依赖）.js",
     "source": null
   },
   {
@@ -2512,795 +2512,523 @@
     "source": null
   },
   {
-    "title": "代码清单34-1: 用 create-vue 初始化 lab-management-system-vue 项目",
+    "title": "代码清单34-1: 项目初始化与 UI 技术栈接入命令序列",
     "lang": "bash",
     "chapter_file": "chapter-034.md",
-    "line": 125,
-    "extracted_file": "src\\代码清单34-1_ 用 create-vue 初始化 lab-management-system-vue 项目.sh",
-    "source": null
-  },
-  {
-    "title": "代码清单34-2: router/index.ts 五分组路由 + import.meta.glob 懒加载",
-    "lang": "typescript",
-    "chapter_file": "chapter-034.md",
-    "line": 245,
-    "extracted_file": "src\\代码清单34-2_ router_index.ts 五分组路由 + import.meta.glob 懒加载.ts",
-    "source": "code/cases/lab-management-system-vue/src/router/index.ts"
-  },
-  {
-    "title": "代码清单34-3: AppSidebar.vue 五分组可折叠侧边栏",
-    "lang": "vue",
-    "chapter_file": "chapter-034.md",
-    "line": 558,
-    "extracted_file": "src\\代码清单34-3_ AppSidebar.vue 五分组可折叠侧边栏.vue",
-    "source": "code/cases/lab-management-system-vue/src/components/AppSidebar.vue"
-  },
-  {
-    "title": "代码清单34-4: layouts/MainLayout.vue 主布局组件（Tailwind + RouterLink + 嵌套出口）",
-    "lang": "vue",
-    "chapter_file": "chapter-034.md",
-    "line": 763,
-    "extracted_file": "src\\代码清单34-4_ layouts_MainLayout.vue 主布局组件（Tailwind + RouterLink + 嵌套出口）.vue",
-    "source": "code/cases/lab-management-system-vue/src/layouts/MainLayout.vue"
-  },
-  {
-    "title": "代码清单34-5: stores/auth.ts 登录态 setup store",
-    "lang": "typescript",
-    "chapter_file": "chapter-034.md",
-    "line": 797,
-    "extracted_file": "src\\代码清单34-5_ stores_auth.ts 登录态 setup store.ts",
-    "source": "code/cases/lab-management-system-vue/src/stores/auth.ts"
-  },
-  {
-    "title": "代码清单34-6: stores/inspection.ts 检测项目 setup store",
-    "lang": "typescript",
-    "chapter_file": "chapter-034.md",
-    "line": 928,
-    "extracted_file": "src\\代码清单34-6_ stores_inspection.ts 检测项目 setup store.ts",
-    "source": "code/cases/lab-management-system-vue/src/stores/inspection.ts"
-  },
-  {
-    "title": "代码清单34-7: stores/workflow.ts 工作流 setup store",
-    "lang": "typescript",
-    "chapter_file": "chapter-034.md",
-    "line": 983,
-    "extracted_file": "src\\代码清单34-7_ stores_workflow.ts 工作流 setup store.ts",
-    "source": "code/cases/lab-management-system-vue/src/stores/workflow.ts"
-  },
-  {
-    "title": "代码清单34-8: types/api.ts 业务实体契约（与 React 姊妹仓共享）",
-    "lang": "typescript",
-    "chapter_file": "chapter-034.md",
-    "line": 1101,
-    "extracted_file": "src\\代码清单34-8_ types_api.ts 业务实体契约（与 React 姊妹仓共享）.ts",
-    "source": "code/cases/lab-management-system-vue/src/types/api.ts"
-  },
-  {
-    "title": "代码清单35-1: stores/auth.ts 登录态与权限的完整 setup store",
-    "lang": "typescript",
-    "chapter_file": "chapter-035.md",
-    "line": 75,
-    "extracted_file": "src\\代码清单35-1_ stores_auth.ts 登录态与权限的完整 setup store.ts",
-    "source": "code/cases/lab-management-system-vue/src/stores/auth.ts"
-  },
-  {
-    "title": "代码清单35-2: composables/useAuth.ts 封装 auth store 的登录态操作",
-    "lang": "typescript",
-    "chapter_file": "chapter-035.md",
-    "line": 220,
-    "extracted_file": "src\\代码清单35-2_ composables_useAuth.ts 封装 auth store 的登录态操作.ts",
-    "source": "code/cases/lab-management-system-vue/src/composables/useAuth.ts"
-  },
-  {
-    "title": "代码清单35-3: api/client.ts axios 实例 + JWT 注入 + 401 回调",
-    "lang": "typescript",
-    "chapter_file": "chapter-035.md",
-    "line": 282,
-    "extracted_file": "src\\代码清单35-3_ api_client.ts axios 实例 + JWT 注入 + 401 回调.ts",
-    "source": "code/cases/lab-management-system-vue/src/api/client.ts"
-  },
-  {
-    "title": "代码清单35-4: main.ts 装配 401 回调到 auth store",
-    "lang": "typescript",
-    "chapter_file": "chapter-035.md",
-    "line": 343,
-    "extracted_file": "src\\代码清单35-4_ main.ts 装配 401 回调到 auth store.ts",
-    "source": "code/cases/lab-management-system-vue/src/main.ts"
-  },
-  {
-    "title": "代码清单35-5: router/index.ts 的 applyAuthGuard 三步校验（完整路由表见代码清单34-2）",
-    "lang": "typescript",
-    "chapter_file": "chapter-035.md",
-    "line": 362,
-    "extracted_file": "src\\代码清单35-5_ router_index.ts 的 applyAuthGuard 三步校验（完整路由表见代码清单34-2）.ts",
-    "source": "code/cases/lab-management-system-vue/src/router/index.ts"
-  },
-  {
-    "title": "代码清单35-6: directives/permission.ts 基于 hasAnyPermission 的自定义指令",
-    "lang": "typescript",
-    "chapter_file": "chapter-035.md",
-    "line": 405,
-    "extracted_file": "src\\代码清单35-6_ directives_permission.ts 基于 hasAnyPermission 的自定义指令.ts",
-    "source": "code/cases/lab-management-system-vue/src/directives/permission.ts"
-  },
-  {
-    "title": "代码清单35-7: views/Login.vue 登录页（Tailwind 卡片 + useAuth + redirect 回跳）",
-    "lang": "vue",
-    "chapter_file": "chapter-035.md",
-    "line": 476,
-    "extracted_file": "src\\代码清单35-7_ views_Login.vue 登录页（Tailwind 卡片 + useAuth + redirect 回跳）.vue",
-    "source": "code/cases/lab-management-system-vue/src/views/Login.vue"
-  },
-  {
-    "title": "代码清单35-8: msw/jwt.ts Mock JWT 颁发与校验（base64url + 固定 signature）",
-    "lang": "typescript",
-    "chapter_file": "chapter-035.md",
-    "line": 572,
-    "extracted_file": "src\\代码清单35-8_ msw_jwt.ts Mock JWT 颁发与校验（base64url + 固定 signature）.ts",
-    "source": "code/cases/lab-management-system-vue/msw/jwt.ts"
-  },
-  {
-    "title": "代码清单35-9: msw/handlers.ts 的 /auth/login + /auth/me handler（完整文件含全部 CRUD handler）",
-    "lang": "typescript",
-    "chapter_file": "chapter-035.md",
-    "line": 650,
-    "extracted_file": "src\\代码清单35-9_ msw_handlers.ts 的 _auth_login + _auth_me handler（完整文件含全部 CRUD handler）.ts",
-    "source": "code/cases/lab-management-system-vue/msw/handlers.ts"
-  },
-  {
-    "title": "代码清单36-1: 列表查询状态 useTable",
-    "lang": "typescript",
-    "chapter_file": "chapter-036.md",
-    "line": 105,
-    "extracted_file": "src\\代码清单36-1_ 列表查询状态 useTable.ts",
-    "source": "code/cases/lab-management-system-vue/src/composables/useTable.ts"
-  },
-  {
-    "title": "代码清单36-2: REST 资源封装 useResource",
-    "lang": "typescript",
-    "chapter_file": "chapter-036.md",
-    "line": 152,
-    "extracted_file": "src\\代码清单36-2_ REST 资源封装 useResource.ts",
-    "source": "code/cases/lab-management-system-vue/src/composables/useResource.ts"
-  },
-  {
-    "title": "代码清单36-3: 报告类别查询 useCategories",
-    "lang": "typescript",
-    "chapter_file": "chapter-036.md",
-    "line": 217,
-    "extracted_file": "src\\代码清单36-3_ 报告类别查询 useCategories.ts",
-    "source": "code/cases/lab-management-system-vue/src/composables/useCategories.ts"
-  },
-  {
-    "title": "代码清单36-4: 合同管理列表 ProjectList",
-    "lang": "vue",
-    "chapter_file": "chapter-036.md",
-    "line": 258,
-    "extracted_file": "src\\代码清单36-4_ 合同管理列表 ProjectList.vue",
-    "source": "code/cases/lab-management-system-vue/src/views/inspection/ProjectList.vue"
-  },
-  {
-    "title": "代码清单36-5: 接样管理列表 ReceiptList",
-    "lang": "vue",
-    "chapter_file": "chapter-036.md",
-    "line": 363,
-    "extracted_file": "src\\代码清单36-5_ 接样管理列表 ReceiptList.vue",
-    "source": "code/cases/lab-management-system-vue/src/views/receipts/ReceiptList.vue"
-  },
-  {
-    "title": "代码清单36-6: 数据录入页 DataEntryPage",
-    "lang": "vue",
-    "chapter_file": "chapter-036.md",
-    "line": 477,
-    "extracted_file": "src\\代码清单36-6_ 数据录入页 DataEntryPage.vue",
-    "source": "code/cases/lab-management-system-vue/src/views/data-entry/DataEntryPage.vue"
-  },
-  {
-    "title": "代码清单36-7: 任务安排页 TaskAssignmentPage",
-    "lang": "vue",
-    "chapter_file": "chapter-036.md",
-    "line": 540,
-    "extracted_file": "src\\代码清单36-7_ 任务安排页 TaskAssignmentPage.vue",
-    "source": "code/cases/lab-management-system-vue/src/views/task-assignment/TaskAssignmentPage.vue"
-  },
-  {
-    "title": "代码清单36-8: 用户管理 UsersList",
-    "lang": "vue",
-    "chapter_file": "chapter-036.md",
-    "line": 636,
-    "extracted_file": "src\\代码清单36-8_ 用户管理 UsersList.vue",
-    "source": "code/cases/lab-management-system-vue/src/views/settings/UsersList.vue"
-  },
-  {
-    "title": "代码清单37-1: types/api.ts FlowStage 八阶段 + completed 终态",
-    "lang": "typescript",
-    "chapter_file": "chapter-037.md",
-    "line": 23,
-    "extracted_file": "src\\代码清单37-1_ types_api.ts FlowStage 八阶段 + completed 终态.ts",
-    "source": "code/cases/lab-management-system-vue/src/types/api.ts"
-  },
-  {
-    "title": "代码清单37-2: stores/workflow.ts 流程状态机 setup store",
-    "lang": "typescript",
-    "chapter_file": "chapter-037.md",
-    "line": 57,
-    "extracted_file": "src\\代码清单37-2_ stores_workflow.ts 流程状态机 setup store.ts",
-    "source": "code/cases/lab-management-system-vue/src/stores/workflow.ts"
-  },
-  {
-    "title": "代码清单37-3: FlowStagePage props 与提交/退回计算",
-    "lang": "typescript",
-    "chapter_file": "chapter-037.md",
-    "line": 144,
-    "extracted_file": "src\\代码清单37-3_ FlowStagePage props 与提交_退回计算.ts",
-    "source": "code/cases/lab-management-system-vue/src/components/FlowStagePage.vue"
-  },
-  {
-    "title": "代码清单37-4: FlowStagePage 数据加载 + 三态过滤",
-    "lang": "typescript",
-    "chapter_file": "chapter-037.md",
-    "line": 176,
-    "extracted_file": "src\\代码清单37-4_ FlowStagePage 数据加载 + 三态过滤.ts",
-    "source": "code/cases/lab-management-system-vue/src/components/FlowStagePage.vue"
-  },
-  {
-    "title": "代码清单37-5: FlowStagePage 跨阶段复用时重置本地状态",
-    "lang": "typescript",
-    "chapter_file": "chapter-037.md",
-    "line": 211,
-    "extracted_file": "src\\代码清单37-5_ FlowStagePage 跨阶段复用时重置本地状态.ts",
-    "source": "code/cases/lab-management-system-vue/src/components/FlowStagePage.vue"
-  },
-  {
-    "title": "代码清单37-6: FlowStagePage 批量提交/退回/撤回走 receipt.flowAction",
-    "lang": "typescript",
-    "chapter_file": "chapter-037.md",
-    "line": 230,
-    "extracted_file": "src\\代码清单37-6_ FlowStagePage 批量提交_退回_撤回走 receipt.flowAction.ts",
-    "source": "code/cases/lab-management-system-vue/src/components/FlowStagePage.vue"
-  },
-  {
-    "title": "代码清单37-7: ReportReview.vue 报告审核阶段壳",
-    "lang": "vue",
-    "chapter_file": "chapter-037.md",
-    "line": 250,
-    "extracted_file": "src\\代码清单37-7_ ReportReview.vue 报告审核阶段壳.vue",
-    "source": "code/cases/lab-management-system-vue/src/views/reports/ReportReview.vue"
-  },
-  {
-    "title": "代码清单37-8: useCategories composable + categoryName 纯函数",
-    "lang": "typescript",
-    "chapter_file": "chapter-037.md",
-    "line": 299,
-    "extracted_file": "src\\代码清单37-8_ useCategories composable + categoryName 纯函数.ts",
-    "source": "code/cases/lab-management-system-vue/src/composables/useCategories.ts"
-  },
-  {
-    "title": "代码清单37-9: renderReport.ts 模板标签替换 + 特殊表渲染",
-    "lang": "typescript",
-    "chapter_file": "chapter-037.md",
-    "line": 330,
-    "extracted_file": "src\\代码清单37-9_ renderReport.ts 模板标签替换 + 特殊表渲染.ts",
-    "source": "code/cases/lab-management-system-vue/src/components/renderReport.ts"
-  },
-  {
-    "title": "代码清单37-10: ReportPreviewModal 三路并行渲染",
-    "lang": "vue",
-    "chapter_file": "chapter-037.md",
-    "line": 366,
-    "extracted_file": "src\\代码清单37-10_ ReportPreviewModal 三路并行渲染.vue",
-    "source": "code/cases/lab-management-system-vue/src/components/ReportPreviewModal.vue"
-  },
-  {
-    "title": "代码清单37-11: ConfirmModal 二次确认弹窗 props",
-    "lang": "vue",
-    "chapter_file": "chapter-037.md",
-    "line": 413,
-    "extracted_file": "src\\代码清单37-11_ ConfirmModal 二次确认弹窗 props.vue",
-    "source": "code/cases/lab-management-system-vue/src/components/ConfirmModal.vue"
-  },
-  {
-    "title": "代码清单37-12: ConfirmModal 在业务页的标准用法",
-    "lang": "typescript",
-    "chapter_file": "chapter-037.md",
-    "line": 426,
-    "extracted_file": "src\\代码清单37-12_ ConfirmModal 在业务页的标准用法.ts",
-    "source": "code/cases/lab-management-system-vue/src/views/receipts/ReceiptList.vue"
-  },
-  {
-    "title": "代码清单37-13: ConfirmModal 接入删除接样单",
-    "lang": "vue",
-    "chapter_file": "chapter-037.md",
-    "line": 435,
-    "extracted_file": "src\\代码清单37-13_ ConfirmModal 接入删除接样单.vue",
-    "source": "code/cases/lab-management-system-vue/src/views/receipts/ReceiptList.vue"
-  },
-  {
-    "title": "代码清单37-14: useReportStore v1 三态工作流",
-    "lang": "typescript",
-    "chapter_file": "chapter-037.md",
-    "line": 455,
-    "extracted_file": "src\\代码清单37-14_ useReportStore v1 三态工作流.ts",
-    "source": "code/cases/lab-management-system-vue/src/stores/report.ts"
-  },
-  {
-    "title": "代码清单37-15: ReportList v1 三态行内按钮",
-    "lang": "vue",
-    "chapter_file": "chapter-037.md",
-    "line": 476,
-    "extracted_file": "src\\代码清单37-15_ ReportList v1 三态行内按钮.vue",
-    "source": "code/cases/lab-management-system-vue/src/views/reports/ReportList.vue"
-  },
-  {
-    "title": "代码清单37-16: ReportWorkflowList v2 五态行内按钮 + 工作流动作",
-    "lang": "vue",
-    "chapter_file": "chapter-037.md",
-    "line": 490,
-    "extracted_file": "src\\代码清单37-16_ ReportWorkflowList v2 五态行内按钮 + 工作流动作.vue",
-    "source": "code/cases/lab-management-system-vue/src/views/reports/ReportWorkflowList.vue"
-  },
-  {
-    "title": "代码清单37-17: ReportWorkflowFormModal 三级联动",
-    "lang": "typescript",
-    "chapter_file": "chapter-037.md",
-    "line": 521,
-    "extracted_file": "src\\代码清单37-17_ ReportWorkflowFormModal 三级联动.ts",
-    "source": "code/cases/lab-management-system-vue/src/views/reports/ReportWorkflowFormModal.vue"
-  },
-  {
-    "title": "代码清单37-18: useAuditStore fetchLogs + exportLogs",
-    "lang": "typescript",
-    "chapter_file": "chapter-037.md",
-    "line": 556,
-    "extracted_file": "src\\代码清单37-18_ useAuditStore fetchLogs + exportLogs.ts",
-    "source": "code/cases/lab-management-system-vue/src/stores/audit.ts"
-  },
-  {
-    "title": "代码清单37-19: AuditLogList 视图分四段",
-    "lang": "vue",
-    "chapter_file": "chapter-037.md",
-    "line": 591,
-    "extracted_file": "src\\代码清单37-19_ AuditLogList 视图分四段.vue",
-    "source": "code/cases/lab-management-system-vue/src/views/audit/AuditLogList.vue"
-  },
-  {
-    "title": "代码清单37-20: auditQuery 派生 computed",
-    "lang": "typescript",
-    "chapter_file": "chapter-037.md",
-    "line": 612,
-    "extracted_file": "src\\代码清单37-20_ auditQuery 派生 computed.ts",
-    "source": "code/cases/lab-management-system-vue/src/views/audit/AuditLogList.vue"
-  },
-  {
-    "title": "代码清单37-21: /audit-logs MSW handler",
-    "lang": "typescript",
-    "chapter_file": "chapter-037.md",
-    "line": 626,
-    "extracted_file": "src\\代码清单37-21_ _audit-logs MSW handler.ts",
-    "source": "code/cases/lab-management-system-vue/msw/handlers.ts"
-  },
-  {
-    "title": "代码清单38-1: Vitest 测试环境与覆盖率门槛",
-    "lang": "typescript",
-    "chapter_file": "chapter-038.md",
     "line": 26,
-    "extracted_file": "src\\代码清单38-1_ Vitest 测试环境与覆盖率门槛.ts",
-    "source": "code/cases/lab-management-system-vue/vitest.config.ts"
+    "extracted_file": "src\\代码清单34-1_ 项目初始化与 UI 技术栈接入命令序列.sh",
+    "source": null
   },
   {
-    "title": "代码清单38-2: receipt store 的流程动作测试",
+    "title": "代码清单34-2: 路由表——懒加载业务页与 404 兜底",
     "lang": "typescript",
-    "chapter_file": "chapter-038.md",
-    "line": 56,
-    "extracted_file": "src\\代码清单38-2_ receipt store 的流程动作测试.ts",
-    "source": "code/cases/lab-management-system-vue/tests/stores/receipt.store.spec.ts"
+    "chapter_file": "chapter-034.md",
+    "line": 118,
+    "extracted_file": "src\\代码清单34-2_ 路由表——懒加载业务页与 404 兜底.ts",
+    "source": "src/router.ts"
   },
   {
-    "title": "代码清单38-3: DataEntryPage 的挂载与弹窗断言",
+    "title": "代码清单34-3: AppShell 布局骨架——守卫分支与内容出口",
+    "lang": "vue",
+    "chapter_file": "chapter-034.md",
+    "line": 186,
+    "extracted_file": "src\\代码清单34-3_ AppShell 布局骨架——守卫分支与内容出口.vue",
+    "source": "src/components/app/AppShell.vue"
+  },
+  {
+    "title": "代码清单34-4: 侧栏菜单的 props 声明与选中态前缀匹配",
+    "lang": "vue",
+    "chapter_file": "chapter-034.md",
+    "line": 242,
+    "extracted_file": "src\\代码清单34-4_ 侧栏菜单的 props 声明与选中态前缀匹配.vue",
+    "source": "src/components/app/SidebarNav.vue"
+  },
+  {
+    "title": "代码清单34-5: orval 配置——从 OpenAPI 契约生成端点",
     "lang": "typescript",
-    "chapter_file": "chapter-038.md",
-    "line": 89,
-    "extracted_file": "src\\代码清单38-3_ DataEntryPage 的挂载与弹窗断言.ts",
-    "source": "code/cases/lab-management-system-vue/tests/views/DataEntryPage.spec.ts"
+    "chapter_file": "chapter-034.md",
+    "line": 295,
+    "extracted_file": "src\\代码清单34-5_ orval 配置——从 OpenAPI 契约生成端点.ts",
+    "source": "orval.config.ts"
   },
   {
-    "title": "代码清单38-4: 接样单提交后的状态前进断言",
+    "title": "代码清单34-6: 消费端——从生成物导入具名函数并加载数据",
+    "lang": "vue",
+    "chapter_file": "chapter-034.md",
+    "line": 353,
+    "extracted_file": "src\\代码清单34-6_ 消费端——从生成物导入具名函数并加载数据.vue",
+    "source": "src/features/contracts/ContractsList.vue"
+  },
+  {
+    "title": "代码清单34-7: Vue Query 最小消费示意（教学片段，非源码摘录）",
+    "lang": "vue",
+    "chapter_file": "chapter-034.md",
+    "line": 387,
+    "extracted_file": "src\\代码清单34-7_ Vue Query 最小消费示意（教学片段，非源码摘录）.vue",
+    "source": null
+  },
+  {
+    "title": "代码清单34-8: pages 薄壳——ModelsPage 全文",
+    "lang": "vue",
+    "chapter_file": "chapter-034.md",
+    "line": 461,
+    "extracted_file": "src\\代码清单34-8_ pages 薄壳——ModelsPage 全文.vue",
+    "source": "src/pages/ModelsPage.vue"
+  },
+  {
+    "title": "代码清单34-9: composables 层——菜单拉取收进组合式函数",
     "lang": "typescript",
-    "chapter_file": "chapter-038.md",
-    "line": 124,
-    "extracted_file": "src\\代码清单38-4_ 接样单提交后的状态前进断言.ts",
-    "source": "code/cases/lab-management-system-vue/tests/integration/receiptFlow.integration.spec.ts"
+    "chapter_file": "chapter-034.md",
+    "line": 484,
+    "extracted_file": "src\\代码清单34-9_ composables 层——菜单拉取收进组合式函数.ts",
+    "source": "src/composables/use-backend-menus.ts"
   },
   {
-    "title": "代码清单38-5: 两阶段构建并交给 Nginx 服务",
-    "lang": "dockerfile",
-    "chapter_file": "chapter-038.md",
-    "line": 164,
-    "extracted_file": "src\\代码清单38-5_ 两阶段构建并交给 Nginx 服务.dockerfile",
-    "source": "code/cases/lab-management-system-vue/Dockerfile"
-  },
-  {
-    "title": "代码清单38-6: GitHub Actions 测试与构建流水线",
-    "lang": "yaml",
-    "chapter_file": "chapter-038.md",
-    "line": 187,
-    "extracted_file": "src\\代码清单38-6_ GitHub Actions 测试与构建流水线.yml",
-    "source": "code/cases/lab-management-system-vue/.github/workflows/ci.yml"
-  },
-  {
-    "title": "代码清单39-1: types/tenant.ts SaaS 多租户类型契约",
+    "title": "代码清单34-10: features 按域归位——接样列表的依赖面",
     "lang": "typescript",
-    "chapter_file": "chapter-039.md",
+    "chapter_file": "chapter-034.md",
+    "line": 540,
+    "extracted_file": "src\\代码清单34-10_ features 按域归位——接样列表的依赖面.ts",
+    "source": "src/features/receipts/ReceiptsList.vue"
+  },
+  {
+    "title": "代码清单34-11: features 按域归位——接样详情页",
+    "lang": "vue",
+    "chapter_file": "chapter-034.md",
+    "line": 559,
+    "extracted_file": "src\\代码清单34-11_ features 按域归位——接样详情页.vue",
+    "source": "src/features/receipts/ReceiptDetail.vue"
+  },
+  {
+    "title": "代码清单35-1: LoginPage 的 SSO 授权码流两条分支",
+    "lang": "vue",
+    "chapter_file": "chapter-035.md",
+    "line": 41,
+    "extracted_file": "src\\代码清单35-1_ LoginPage 的 SSO 授权码流两条分支.vue",
+    "source": "src/pages/LoginPage.vue"
+  },
+  {
+    "title": "代码清单35-2: auth store 的四态状态机与转移表",
+    "lang": "typescript",
+    "chapter_file": "chapter-035.md",
+    "line": 272,
+    "extracted_file": "src\\代码清单35-2_ auth store 的四态状态机与转移表.ts",
+    "source": "src/state/auth.ts"
+  },
+  {
+    "title": "代码清单35-3: use-backend-menus 拉取契约菜单树与 path 归一化",
+    "lang": "typescript",
+    "chapter_file": "chapter-035.md",
+    "line": 465,
+    "extracted_file": "src\\代码清单35-3_ use-backend-menus 拉取契约菜单树与 path 归一化.ts",
+    "source": "src/composables/use-backend-menus.ts"
+  },
+  {
+    "title": "代码清单35-4: SidebarNav 按菜单树三态渲染侧栏",
+    "lang": "vue",
+    "chapter_file": "chapter-035.md",
+    "line": 606,
+    "extracted_file": "src\\代码清单35-4_ SidebarNav 按菜单树三态渲染侧栏.vue",
+    "source": "src/components/app/SidebarNav.vue"
+  },
+  {
+    "title": "代码清单35-5: require-auth 守卫——拦截收口在状态层",
+    "lang": "typescript",
+    "chapter_file": "chapter-035.md",
+    "line": 685,
+    "extracted_file": "src\\代码清单35-5_ require-auth 守卫——拦截收口在状态层.ts",
+    "source": "src/state/require-auth.ts"
+  },
+  {
+    "title": "代码清单35-6: TenantSwitcher 租户切换——换发 token 后整页刷新",
+    "lang": "vue",
+    "chapter_file": "chapter-035.md",
+    "line": 767,
+    "extracted_file": "src\\代码清单35-6_ TenantSwitcher 租户切换——换发 token 后整页刷新.vue",
+    "source": "src/components/app/TenantSwitcher.vue"
+  },
+  {
+    "title": "代码清单35-7: AppShell 顶栏——displayName 空串回退与登出顺序",
+    "lang": "vue",
+    "chapter_file": "chapter-035.md",
+    "line": 863,
+    "extracted_file": "src\\代码清单35-7_ AppShell 顶栏——displayName 空串回退与登出顺序.vue",
+    "source": "src/components/app/AppShell.vue"
+  },
+  {
+    "title": "代码清单36-1: 合同列表的 load() 收口、保存与删除确认",
+    "lang": "vue",
+    "chapter_file": "chapter-036.md",
+    "line": 31,
+    "extracted_file": "src\\代码清单36-1_ 合同列表的 load() 收口、保存与删除确认.vue",
+    "source": "code/lab-management-system-vue/src/features/contracts/ContractsList.vue"
+  },
+  {
+    "title": "代码清单36-2: 接样列表的三态过滤与新建保存",
+    "lang": "vue",
+    "chapter_file": "chapter-036.md",
+    "line": 116,
+    "extracted_file": "src\\代码清单36-2_ 接样列表的三态过滤与新建保存.vue",
+    "source": "code/lab-management-system-vue/src/features/receipts/ReceiptsList.vue"
+  },
+  {
+    "title": "代码清单36-3: 数据录入的两分支选卡与 onChange 上报",
+    "lang": "vue",
+    "chapter_file": "chapter-036.md",
+    "line": 204,
+    "extracted_file": "src\\代码清单36-3_ 数据录入的两分支选卡与 onChange 上报.vue",
+    "source": "code/lab-management-system-vue/src/features/data-entry/DataEntryPage.vue"
+  },
+  {
+    "title": "代码清单36-4: 颗粒级配卡片的配置切换、行重建与 JSON 上报",
+    "lang": "vue",
+    "chapter_file": "chapter-036.md",
+    "line": 263,
+    "extracted_file": "src\\代码清单36-4_ 颗粒级配卡片的配置切换、行重建与 JSON 上报.vue",
+    "source": "code/lab-management-system-vue/src/features/data-entry/models/ParticleGradationCard.vue"
+  },
+  {
+    "title": "代码清单36-5: 检测能力列表的多级联动过滤（关联表反查）",
+    "lang": "typescript",
+    "chapter_file": "chapter-036.md",
+    "line": 339,
+    "extracted_file": "src\\代码清单36-5_ 检测能力列表的多级联动过滤（关联表反查）.ts",
+    "source": "code/lab-management-system-vue/src/features/inspection-capability/InspectionCapabilityList.vue"
+  },
+  {
+    "title": "代码清单36-6: 参数与标准关联的保守 toggle",
+    "lang": "typescript",
+    "chapter_file": "chapter-036.md",
+    "line": 379,
+    "extracted_file": "src\\代码清单36-6_ 参数与标准关联的保守 toggle.ts",
+    "source": "code/lab-management-system-vue/src/features/inspection-capability/ParameterStandardLinkDialog.vue"
+  },
+  {
+    "title": "代码清单36-7: 反例：绕过生成层的手写请求（教学示意，非仓库代码）",
+    "lang": "typescript",
+    "chapter_file": "chapter-036.md",
+    "line": 411,
+    "extracted_file": "src\\代码清单36-7_ 反例：绕过生成层的手写请求（教学示意，非仓库代码）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单37-1: FlowStatus 枚举（orval 生成物，只读）",
+    "lang": "typescript",
+    "chapter_file": "chapter-037.md",
     "line": 46,
-    "extracted_file": "src\\代码清单39-1_ types_tenant.ts SaaS 多租户类型契约.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/types/tenant.ts"
+    "extracted_file": "src\\代码清单37-1_ FlowStatus 枚举（orval 生成物，只读）.ts",
+    "source": "code/lab-management-system-vue/src/api/endpoints/model/flowStatus.ts"
   },
   {
-    "title": "代码清单39-2: stores/tenant.ts 租户上下文单一事实来源（节选）",
+    "title": "代码清单37-2: FlowAction 三动作枚举（orval 生成物，只读）",
     "lang": "typescript",
-    "chapter_file": "chapter-039.md",
-    "line": 100,
-    "extracted_file": "src\\代码清单39-2_ stores_tenant.ts 租户上下文单一事实来源（节选）.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/stores/tenant.ts"
+    "chapter_file": "chapter-037.md",
+    "line": 70,
+    "extracted_file": "src\\代码清单37-2_ FlowAction 三动作枚举（orval 生成物，只读）.ts",
+    "source": "code/lab-management-system-vue/src/api/endpoints/model/flowAction.ts"
   },
   {
-    "title": "代码清单39-3: api/client.ts 拦截器统一注入 X-Tenant-ID",
-    "lang": "typescript",
-    "chapter_file": "chapter-039.md",
-    "line": 190,
-    "extracted_file": "src\\代码清单39-3_ api_client.ts 拦截器统一注入 X-Tenant-ID.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/api/client.ts"
-  },
-  {
-    "title": "代码清单39-4: router/dynamicRoutes.ts 按功能模块动态注册路由",
-    "lang": "typescript",
-    "chapter_file": "chapter-039.md",
-    "line": 261,
-    "extracted_file": "src\\代码清单39-4_ router_dynamicRoutes.ts 按功能模块动态注册路由.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/router/dynamicRoutes.ts"
-  },
-  {
-    "title": "代码清单39-5: router/index.ts 多租户守卫链路（节选）",
-    "lang": "typescript",
-    "chapter_file": "chapter-039.md",
-    "line": 316,
-    "extracted_file": "src\\代码清单39-5_ router_index.ts 多租户守卫链路（节选）.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/router/index.ts"
-  },
-  {
-    "title": "代码清单39-6: composables/useTheme.ts CSS 变量加 provide/inject 主题",
-    "lang": "typescript",
-    "chapter_file": "chapter-039.md",
-    "line": 424,
-    "extracted_file": "src\\代码清单39-6_ composables_useTheme.ts CSS 变量加 provide_inject 主题.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/composables/useTheme.ts"
-  },
-  {
-    "title": "代码清单39-7: views/tenant/TenantLayout.vue 租户布局入口",
+    "title": "代码清单37-3: 接样列表的提交按钮派生与 act 提交",
     "lang": "vue",
-    "chapter_file": "chapter-039.md",
-    "line": 478,
-    "extracted_file": "src\\代码清单39-7_ views_tenant_TenantLayout.vue 租户布局入口.vue",
-    "source": "code/cases/saas-identity-platform-vue/src/views/tenant/TenantLayout.vue"
+    "chapter_file": "chapter-037.md",
+    "line": 93,
+    "extracted_file": "src\\代码清单37-3_ 接样列表的提交按钮派生与 act 提交.vue",
+    "source": "code/lab-management-system-vue/src/features/receipts/ReceiptsList.vue"
   },
   {
-    "title": "代码清单39-8: components/AppSidebar.vue 多租户侧边栏分组（节选）",
+    "title": "代码清单37-4: 任务分配的安排保存（PUT task）",
+    "lang": "typescript",
+    "chapter_file": "chapter-037.md",
+    "line": 165,
+    "extracted_file": "src\\代码清单37-4_ 任务分配的安排保存（PUT task）.ts",
+    "source": "code/lab-management-system-vue/src/features/task-assignment/TaskAssignmentList.vue"
+  },
+  {
+    "title": "代码清单37-5: 报告四阶段共享页的 STAGE_ACT 映射与批量提交/退回",
     "lang": "vue",
-    "chapter_file": "chapter-039.md",
-    "line": 542,
-    "extracted_file": "src\\代码清单39-8_ components_AppSidebar.vue 多租户侧边栏分组（节选）.vue",
-    "source": "code/cases/saas-identity-platform-vue/src/components/AppSidebar.vue"
+    "chapter_file": "chapter-037.md",
+    "line": 200,
+    "extracted_file": "src\\代码清单37-5_ 报告四阶段共享页的 STAGE_ACT 映射与批量提交_退回.vue",
+    "source": "code/lab-management-system-vue/src/features/reports/ReportPhasePage.vue"
   },
   {
-    "title": "代码清单39-9: mocks/handlers.ts 租户相关 handler（节选）",
-    "lang": "typescript",
-    "chapter_file": "chapter-039.md",
-    "line": 640,
-    "extracted_file": "src\\代码清单39-9_ mocks_handlers.ts 租户相关 handler（节选）.ts",
-    "source": "code/cases/saas-identity-platform-vue/mocks/handlers.ts"
+    "title": "代码清单37-6: 流程历史时间线的倒序渲染",
+    "lang": "vue",
+    "chapter_file": "chapter-037.md",
+    "line": 282,
+    "extracted_file": "src\\代码清单37-6_ 流程历史时间线的倒序渲染.vue",
+    "source": "code/lab-management-system-vue/src/features/receipts/ReceiptDetail.vue"
   },
   {
-    "title": "代码清单39-10: 按 tenantId 分片业务状态的简化示意（非仓库实现）",
+    "title": "代码清单37-7: 反例：前端自建状态转移合法性表（教学示意，非仓库代码）",
     "lang": "typescript",
-    "chapter_file": "chapter-039.md",
-    "line": 722,
-    "extracted_file": "src\\代码清单39-10_ 按 tenantId 分片业务状态的简化示意（非仓库实现）.ts",
+    "chapter_file": "chapter-037.md",
+    "line": 322,
+    "extracted_file": "src\\代码清单37-7_ 反例：前端自建状态转移合法性表（教学示意，非仓库代码）.ts",
     "source": null
   },
   {
-    "title": "代码清单40-1: types/rbac.ts 角色权限矩阵与 RBAC 类型",
-    "lang": "typescript",
-    "chapter_file": "chapter-040.md",
-    "line": 44,
-    "extracted_file": "src\\代码清单40-1_ types_rbac.ts 角色权限矩阵与 RBAC 类型.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/types/rbac.ts"
-  },
-  {
-    "title": "代码清单40-2: api/client.ts 共享 axios 实例与 token/租户头注入",
-    "lang": "typescript",
-    "chapter_file": "chapter-040.md",
-    "line": 111,
-    "extracted_file": "src\\代码清单40-2_ api_client.ts 共享 axios 实例与 token_租户头注入.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/api/client.ts"
-  },
-  {
-    "title": "代码清单40-3: stores/auth.ts 支持组织联动刷新的认证 store",
-    "lang": "typescript",
-    "chapter_file": "chapter-040.md",
-    "line": 160,
-    "extracted_file": "src\\代码清单40-3_ stores_auth.ts 支持组织联动刷新的认证 store.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/stores/auth.ts"
-  },
-  {
-    "title": "代码清单40-4: composables/useSso.ts SSO 跳转与回调 exchange",
-    "lang": "typescript",
-    "chapter_file": "chapter-040.md",
-    "line": 262,
-    "extracted_file": "src\\代码清单40-4_ composables_useSso.ts SSO 跳转与回调 exchange.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/composables/useSso.ts"
-  },
-  {
-    "title": "代码清单40-5: composables/useOAuth.ts OAuth2.0 授权码前端流程",
-    "lang": "typescript",
-    "chapter_file": "chapter-040.md",
-    "line": 312,
-    "extracted_file": "src\\代码清单40-5_ composables_useOAuth.ts OAuth2.0 授权码前端流程.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/composables/useOAuth.ts"
-  },
-  {
-    "title": "代码清单40-6: composables/usePermission.ts 函数级权限判断",
-    "lang": "typescript",
-    "chapter_file": "chapter-040.md",
-    "line": 378,
-    "extracted_file": "src\\代码清单40-6_ composables_usePermission.ts 函数级权限判断.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/composables/usePermission.ts"
-  },
-  {
-    "title": "代码清单40-7: directives/permission.ts 按钮级权限指令",
-    "lang": "typescript",
-    "chapter_file": "chapter-040.md",
-    "line": 413,
-    "extracted_file": "src\\代码清单40-7_ directives_permission.ts 按钮级权限指令.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/directives/permission.ts"
-  },
-  {
-    "title": "代码清单40-8: router/index.ts 懒加载映射表 + 多层守卫（节选）",
-    "lang": "typescript",
-    "chapter_file": "chapter-040.md",
-    "line": 455,
-    "extracted_file": "src\\代码清单40-8_ router_index.ts 懒加载映射表 + 多层守卫（节选）.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/router/index.ts"
-  },
-  {
-    "title": "代码清单40-9: stores/rbac.ts 角色 CRUD store",
-    "lang": "typescript",
-    "chapter_file": "chapter-040.md",
-    "line": 542,
-    "extracted_file": "src\\代码清单40-9_ stores_rbac.ts 角色 CRUD store.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/stores/rbac.ts"
-  },
-  {
-    "title": "代码清单40-10: views/roles/RolesList.vue 角色列表页 script（节选）",
-    "lang": "vue",
-    "chapter_file": "chapter-040.md",
-    "line": 632,
-    "extracted_file": "src\\代码清单40-10_ views_roles_RolesList.vue 角色列表页 script（节选）.vue",
-    "source": "code/cases/saas-identity-platform-vue/src/views/roles/RolesList.vue"
-  },
-  {
-    "title": "代码清单40-11: views/roles/MenuPermissions.vue 矩阵状态与父子联动（节选）",
-    "lang": "vue",
-    "chapter_file": "chapter-040.md",
-    "line": 715,
-    "extracted_file": "src\\代码清单40-11_ views_roles_MenuPermissions.vue 矩阵状态与父子联动（节选）.vue",
-    "source": "code/cases/saas-identity-platform-vue/src/views/roles/MenuPermissions.vue"
-  },
-  {
-    "title": "代码清单40-12: types/security.ts 登录安全配置类型（节选）",
-    "lang": "typescript",
-    "chapter_file": "chapter-040.md",
-    "line": 857,
-    "extracted_file": "src\\代码清单40-12_ types_security.ts 登录安全配置类型（节选）.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/types/security.ts"
-  },
-  {
-    "title": "代码清单40-13: stores/security.ts 聚合安全配置 store（节选）",
-    "lang": "typescript",
-    "chapter_file": "chapter-040.md",
-    "line": 930,
-    "extracted_file": "src\\代码清单40-13_ stores_security.ts 聚合安全配置 store（节选）.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/stores/security.ts"
-  },
-  {
-    "title": "代码清单40-14: views/auth/ApiKeysList.vue API Key 管理（CRUD 代表）",
-    "lang": "vue",
-    "chapter_file": "chapter-040.md",
-    "line": 1013,
-    "extracted_file": "src\\代码清单40-14_ views_auth_ApiKeysList.vue API Key 管理（CRUD 代表）.vue",
-    "source": "code/cases/saas-identity-platform-vue/src/views/auth/ApiKeysList.vue"
-  },
-  {
-    "title": "代码清单40-15: OAuth 回调页组件（简化示意，非仓库文件）",
-    "lang": "vue",
-    "chapter_file": "chapter-040.md",
-    "line": 1050,
-    "extracted_file": "src\\代码清单40-15_ OAuth 回调页组件（简化示意，非仓库文件）.vue",
-    "source": null
-  },
-  {
-    "title": "代码清单40-16: 组织切换与权限展示控制台（简化示意，非仓库文件）",
-    "lang": "vue",
-    "chapter_file": "chapter-040.md",
-    "line": 1100,
-    "extracted_file": "src\\代码清单40-16_ 组织切换与权限展示控制台（简化示意，非仓库文件）.vue",
-    "source": null
-  },
-  {
-    "title": "代码清单41-1: 组织树递归节点组件",
-    "lang": "vue",
-    "chapter_file": "chapter-041.md",
+    "title": "代码清单38-1: 拉起案例一后端的最小命令序列",
+    "lang": "bash",
+    "chapter_file": "chapter-038.md",
     "line": 22,
-    "extracted_file": "src\\代码清单41-1_ 组织树递归节点组件.vue",
-    "source": "code/cases/saas-identity-platform-vue/src/components/OrgTreeNode.vue"
-  },
-  {
-    "title": "代码清单41-2: 组织管理页：树渲染 + 选中态 + 工具栏（节选）",
-    "lang": "vue",
-    "chapter_file": "chapter-041.md",
-    "line": 88,
-    "extracted_file": "src\\代码清单41-2_ 组织管理页：树渲染 + 选中态 + 工具栏（节选）.vue",
-    "source": "code/cases/saas-identity-platform-vue/src/views/OrgInfo.vue"
-  },
-  {
-    "title": "代码清单41-3: 组织树 CRUD（org store 节选）",
-    "lang": "typescript",
-    "chapter_file": "chapter-041.md",
-    "line": 241,
-    "extracted_file": "src\\代码清单41-3_ 组织树 CRUD（org store 节选）.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/stores/org.ts"
-  },
-  {
-    "title": "代码清单41-4: 组织节点表单弹窗（节选）",
-    "lang": "vue",
-    "chapter_file": "chapter-041.md",
-    "line": 294,
-    "extracted_file": "src\\代码清单41-4_ 组织节点表单弹窗（节选）.vue",
-    "source": "code/cases/saas-identity-platform-vue/src/components/OrgNodeFormModal.vue"
-  },
-  {
-    "title": "代码清单41-5: useTable 列表分页与搜索状态组合式函数",
-    "lang": "typescript",
-    "chapter_file": "chapter-041.md",
-    "line": 354,
-    "extracted_file": "src\\代码清单41-5_ useTable 列表分页与搜索状态组合式函数.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/composables/useTable.ts"
-  },
-  {
-    "title": "代码清单41-6: 用户列表页（useTable + useUserStore 组合）",
-    "lang": "vue",
-    "chapter_file": "chapter-041.md",
-    "line": 443,
-    "extracted_file": "src\\代码清单41-6_ 用户列表页（useTable + useUserStore 组合）.vue",
-    "source": "code/cases/saas-identity-platform-vue/src/views/user/UserList.vue"
-  },
-  {
-    "title": "代码清单41-7: 岗位列表（群组化 CRUD 同构样板）",
-    "lang": "vue",
-    "chapter_file": "chapter-041.md",
-    "line": 597,
-    "extracted_file": "src\\代码清单41-7_ 岗位列表（群组化 CRUD 同构样板）.vue",
-    "source": "code/cases/saas-identity-platform-vue/src/views/positions/PositionsList.vue"
-  },
-  {
-    "title": "代码清单41-8: 岗位/用户组/权限组类型契约（节选）",
-    "lang": "typescript",
-    "chapter_file": "chapter-041.md",
-    "line": 663,
-    "extracted_file": "src\\代码清单41-8_ 岗位_用户组_权限组类型契约（节选）.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/types/org.ts"
-  },
-  {
-    "title": "代码清单41-9: useVirtualList 定高虚拟滚动组合式函数",
-    "lang": "typescript",
-    "chapter_file": "chapter-041.md",
-    "line": 716,
-    "extracted_file": "src\\代码清单41-9_ useVirtualList 定高虚拟滚动组合式函数.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/composables/useVirtualList.ts"
-  },
-  {
-    "title": "代码清单41-10: 审计日志页（shallowRef + 虚拟滚动 + 分页 + action 过滤）",
-    "lang": "vue",
-    "chapter_file": "chapter-041.md",
-    "line": 778,
-    "extracted_file": "src\\代码清单41-10_ 审计日志页（shallowRef + 虚拟滚动 + 分页 + action 过滤）.vue",
-    "source": "code/cases/saas-identity-platform-vue/src/views/audit/AuditLog.vue"
-  },
-  {
-    "title": "代码清单41-11: reactive 深层代理反例与 shallowRef 替换写法（教学片段）",
-    "lang": "typescript",
-    "chapter_file": "chapter-041.md",
-    "line": 920,
-    "extracted_file": "src\\代码清单41-11_ reactive 深层代理反例与 shallowRef 替换写法（教学片段）.ts",
+    "extracted_file": "src\\代码清单38-1_ 拉起案例一后端的最小命令序列.sh",
     "source": null
   },
   {
-    "title": "代码清单42-1: deploy/nginx.conf 前端静态托管与后端反向代理",
+    "title": "代码清单38-2: .env.local 把 API 基地址指向 :5204（教学配置）",
+    "lang": "bash",
+    "chapter_file": "chapter-038.md",
+    "line": 47,
+    "extracted_file": "src\\代码清单38-2_ .env.local 把 API 基地址指向 _5204（教学配置）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单38-3: 动态菜单的两条验收测试（随仓测试文件教学节选）",
+    "lang": "typescript",
+    "chapter_file": "chapter-038.md",
+    "line": 75,
+    "extracted_file": "src\\代码清单38-3_ 动态菜单的两条验收测试（随仓测试文件教学节选）.ts",
+    "source": "code/lab-management-system-vue/src/composables/use-backend-menus.ts"
+  },
+  {
+    "title": "代码清单38-4: 侧栏根元素的 data-fn 锚点与加载态（节选）",
+    "lang": "vue",
+    "chapter_file": "chapter-038.md",
+    "line": 114,
+    "extracted_file": "src\\代码清单38-4_ 侧栏根元素的 data-fn 锚点与加载态（节选）.vue",
+    "source": "code/lab-management-system-vue/src/components/app/SidebarNav.vue"
+  },
+  {
+    "title": "代码清单38-5: 守卫三态断言与 idle 探针（随仓测试文件教学节选）",
+    "lang": "typescript",
+    "chapter_file": "chapter-038.md",
+    "line": 145,
+    "extracted_file": "src\\代码清单38-5_ 守卫三态断言与 idle 探针（随仓测试文件教学节选）.ts",
+    "source": "code/lab-management-system-vue/src/state/require-auth.ts"
+  },
+  {
+    "title": "代码清单38-6: 领域计算回归锁（随仓测试文件教学节选）",
+    "lang": "typescript",
+    "chapter_file": "chapter-038.md",
+    "line": 206,
+    "extracted_file": "src\\代码清单38-6_ 领域计算回归锁（随仓测试文件教学节选）.ts",
+    "source": "code/lab-management-system-vue/src/features/data-entry/DataEntryPage.vue"
+  },
+  {
+    "title": "代码清单38-7: 仪表盘统计穿透断言（随仓测试文件教学节选）",
+    "lang": "typescript",
+    "chapter_file": "chapter-038.md",
+    "line": 232,
+    "extracted_file": "src\\代码清单38-7_ 仪表盘统计穿透断言（随仓测试文件教学节选）.ts",
+    "source": "code/lab-management-system-vue/src/features/summary/SummaryList.vue"
+  },
+  {
+    "title": "代码清单38-8: 交付流水线三步命令",
+    "lang": "bash",
+    "chapter_file": "chapter-038.md",
+    "line": 264,
+    "extracted_file": "src\\代码清单38-8_ 交付流水线三步命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单39-1: tenant store 租户上下文核心（教学示意节选）",
+    "lang": "typescript",
+    "chapter_file": "chapter-039.md",
+    "line": 51,
+    "extracted_file": "src\\代码清单39-1_ tenant store 租户上下文核心（教学示意节选）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单39-2: 租户维护页的读写接线",
+    "lang": "typescript",
+    "chapter_file": "chapter-039.md",
+    "line": 84,
+    "extracted_file": "src\\代码清单39-2_ 租户维护页的读写接线.ts",
+    "source": "code/saas-identity-platform-vue/src/pages/TenantListPage.vue"
+  },
+  {
+    "title": "代码清单39-3: 租户维护页的三个写操作",
+    "lang": "typescript",
+    "chapter_file": "chapter-039.md",
+    "line": 106,
+    "extracted_file": "src\\代码清单39-3_ 租户维护页的三个写操作.ts",
+    "source": "code/saas-identity-platform-vue/src/pages/TenantListPage.vue"
+  },
+  {
+    "title": "代码清单39-4: whoami 徽标与登出",
+    "lang": "typescript",
+    "chapter_file": "chapter-039.md",
+    "line": 157,
+    "extracted_file": "src\\代码清单39-4_ whoami 徽标与登出.ts",
+    "source": "code/saas-identity-platform-vue/src/components/app/app-shell.vue"
+  },
+  {
+    "title": "代码清单39-5: 切换器的成员关系与显示名翻译",
+    "lang": "typescript",
+    "chapter_file": "chapter-039.md",
+    "line": 183,
+    "extracted_file": "src\\代码清单39-5_ 切换器的成员关系与显示名翻译.ts",
+    "source": "code/saas-identity-platform-vue/src/components/tenant-switcher.vue"
+  },
+  {
+    "title": "代码清单39-6: 切换动作与缓存全量失效",
+    "lang": "typescript",
+    "chapter_file": "chapter-039.md",
+    "line": 208,
+    "extracted_file": "src\\代码清单39-6_ 切换动作与缓存全量失效.ts",
+    "source": "code/saas-identity-platform-vue/src/components/tenant-switcher.vue"
+  },
+  {
+    "title": "代码清单40-1: 登录提交与 Token 处理",
+    "lang": "typescript",
+    "chapter_file": "chapter-040.md",
+    "line": 23,
+    "extracted_file": "src\\代码清单40-1_ 登录提交与 Token 处理.ts",
+    "source": "code/saas-identity-platform-vue/src/pages/LoginPage.vue"
+  },
+  {
+    "title": "代码清单40-2: 角色新建与列表刷新",
+    "lang": "typescript",
+    "chapter_file": "chapter-040.md",
+    "line": 77,
+    "extracted_file": "src\\代码清单40-2_ 角色新建与列表刷新.ts",
+    "source": "code/saas-identity-platform-vue/src/pages/RoleListPage.vue"
+  },
+  {
+    "title": "代码清单40-3: 授权草稿集与勾选交互",
+    "lang": "typescript",
+    "chapter_file": "chapter-040.md",
+    "line": 115,
+    "extracted_file": "src\\代码清单40-3_ 授权草稿集与勾选交互.ts",
+    "source": "code/saas-identity-platform-vue/src/pages/RoleMenuGrantPage.vue"
+  },
+  {
+    "title": "代码清单40-4: 整批保存与失败处置",
+    "lang": "typescript",
+    "chapter_file": "chapter-040.md",
+    "line": 145,
+    "extracted_file": "src\\代码清单40-4_ 整批保存与失败处置.ts",
+    "source": "code/saas-identity-platform-vue/src/pages/RoleMenuGrantPage.vue"
+  },
+  {
+    "title": "代码清单40-5: 给成员分配角色",
+    "lang": "typescript",
+    "chapter_file": "chapter-040.md",
+    "line": 172,
+    "extracted_file": "src\\代码清单40-5_ 给成员分配角色.ts",
+    "source": "code/saas-identity-platform-vue/src/pages/UserListPage.vue"
+  },
+  {
+    "title": "代码清单40-6: 应用启用与停用",
+    "lang": "typescript",
+    "chapter_file": "chapter-040.md",
+    "line": 214,
+    "extracted_file": "src\\代码清单40-6_ 应用启用与停用.ts",
+    "source": "code/saas-identity-platform-vue/src/pages/AppListPage.vue"
+  },
+  {
+    "title": "代码清单40-7: 租户订阅应用",
+    "lang": "typescript",
+    "chapter_file": "chapter-040.md",
+    "line": 233,
+    "extracted_file": "src\\代码清单40-7_ 租户订阅应用.ts",
+    "source": "code/saas-identity-platform-vue/src/pages/TenantApplicationsListPage.vue"
+  },
+  {
+    "title": "代码清单40-8: 扁平菜单自构树",
+    "lang": "typescript",
+    "chapter_file": "chapter-040.md",
+    "line": 258,
+    "extracted_file": "src\\代码清单40-8_ 扁平菜单自构树.ts",
+    "source": "code/saas-identity-platform-vue/src/pages/MenuTreePage.vue"
+  },
+  {
+    "title": "代码清单41-1: 分页参数与列表查询",
+    "lang": "typescript",
+    "chapter_file": "chapter-041.md",
+    "line": 21,
+    "extracted_file": "src\\代码清单41-1_ 分页参数与列表查询.ts",
+    "source": "code/saas-identity-platform-vue/src/pages/UserListPage.vue"
+  },
+  {
+    "title": "代码清单41-2: 翻页与页码边界",
+    "lang": "vue",
+    "chapter_file": "chapter-041.md",
+    "line": 46,
+    "extracted_file": "src\\代码清单41-2_ 翻页与页码边界.vue",
+    "source": "code/saas-identity-platform-vue/src/pages/UserListPage.vue"
+  },
+  {
+    "title": "代码清单41-3: 创建成员与编辑成员",
+    "lang": "typescript",
+    "chapter_file": "chapter-041.md",
+    "line": 71,
+    "extracted_file": "src\\代码清单41-3_ 创建成员与编辑成员.ts",
+    "source": "code/saas-identity-platform-vue/src/pages/UserListPage.vue"
+  },
+  {
+    "title": "代码清单41-4: 删除确认",
+    "lang": "typescript",
+    "chapter_file": "chapter-041.md",
+    "line": 125,
+    "extracted_file": "src\\代码清单41-4_ 删除确认.ts",
+    "source": "code/saas-identity-platform-vue/src/pages/UserListPage.vue"
+  },
+  {
+    "title": "代码清单41-6: 虚拟滚动可见区间计算",
+    "lang": "typescript",
+    "chapter_file": "chapter-041.md",
+    "line": 169,
+    "extracted_file": "src\\代码清单41-6_ 虚拟滚动可见区间计算.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单41-7: 切换菜单只列有效成员关系",
+    "lang": "vue",
+    "chapter_file": "chapter-041.md",
+    "line": 207,
+    "extracted_file": "src\\代码清单41-7_ 切换菜单只列有效成员关系.vue",
+    "source": "code/saas-identity-platform-vue/src/components/tenant-switcher.vue"
+  },
+  {
+    "title": "代码清单42-1: 拉起 saas-identity-platform-aspnetcore 的最小命令序列",
+    "lang": "bash",
+    "chapter_file": "chapter-042.md",
+    "line": 22,
+    "extracted_file": "src\\代码清单42-1_ 拉起 saas-identity-platform-aspnetcore 的最小命令序列.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单42-2: saas 前端 .env.local 指向 :5104（教学配置）",
+    "lang": "bash",
+    "chapter_file": "chapter-042.md",
+    "line": 55,
+    "extracted_file": "src\\代码清单42-2_ saas 前端 .env.local 指向 _5104（教学配置）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单42-3: 双案例环境变量分段规划（教学配置）",
+    "lang": "bash",
+    "chapter_file": "chapter-042.md",
+    "line": 72,
+    "extracted_file": "src\\代码清单42-3_ 双案例环境变量分段规划（教学配置）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单42-4: 案例一 Nginx server 块（教学配置）",
     "lang": "nginx",
     "chapter_file": "chapter-042.md",
-    "line": 28,
-    "extracted_file": "src\\代码清单42-1_ deploy_nginx.conf 前端静态托管与后端反向代理.conf",
-    "source": "code/cases/saas-identity-platform-vue/deploy/nginx.conf"
-  },
-  {
-    "title": "代码清单42-2: vite.config.ts 开发环境 API 代理与构建期常量注入",
-    "lang": "typescript",
-    "chapter_file": "chapter-042.md",
-    "line": 105,
-    "extracted_file": "src\\代码清单42-2_ vite.config.ts 开发环境 API 代理与构建期常量注入.ts",
-    "source": "code/cases/saas-identity-platform-vue/vite.config.ts"
-  },
-  {
-    "title": "代码清单42-3: src/api/client.ts 生产 API 基础地址与请求拦截器",
-    "lang": "typescript",
-    "chapter_file": "chapter-042.md",
-    "line": 143,
-    "extracted_file": "src\\代码清单42-3_ src_api_client.ts 生产 API 基础地址与请求拦截器.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/api/client.ts"
-  },
-  {
-    "title": "代码清单42-4: src/main.ts 应用入口、路由预加载与全局 errorHandler 接线",
-    "lang": "typescript",
-    "chapter_file": "chapter-042.md",
-    "line": 214,
-    "extracted_file": "src\\代码清单42-4_ src_main.ts 应用入口、路由预加载与全局 errorHandler 接线.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/main.ts"
-  },
-  {
-    "title": "代码清单42-5: src/app/errorHandler.ts 全局错误捕获与上报",
-    "lang": "typescript",
-    "chapter_file": "chapter-042.md",
-    "line": 262,
-    "extracted_file": "src\\代码清单42-5_ src_app_errorHandler.ts 全局错误捕获与上报.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/app/errorHandler.ts"
-  },
-  {
-    "title": "代码清单42-6: src/router/nav.ts 平台导航单一来源",
-    "lang": "typescript",
-    "chapter_file": "chapter-042.md",
-    "line": 343,
-    "extracted_file": "src\\代码清单42-6_ src_router_nav.ts 平台导航单一来源.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/router/nav.ts"
-  },
-  {
-    "title": "代码清单42-7: src/views/platform/PlatformLayout.vue 平台布局（节选）",
-    "lang": "vue",
-    "chapter_file": "chapter-042.md",
-    "line": 362,
-    "extracted_file": "src\\代码清单42-7_ src_views_platform_PlatformLayout.vue 平台布局（节选）.vue",
-    "source": "code/cases/saas-identity-platform-vue/src/views/platform/PlatformLayout.vue"
-  },
-  {
-    "title": "代码清单42-8: src/views/platform/AppList.vue 平台应用管理 CRUD（节选）",
-    "lang": "vue",
-    "chapter_file": "chapter-042.md",
-    "line": 402,
-    "extracted_file": "src\\代码清单42-8_ src_views_platform_AppList.vue 平台应用管理 CRUD（节选）.vue",
-    "source": "code/cases/saas-identity-platform-vue/src/views/platform/AppList.vue"
-  },
-  {
-    "title": "代码清单42-9: .github/workflows/ci.yml CI 流水线骨架（lint + typecheck + test + build）",
-    "lang": "yaml",
-    "chapter_file": "chapter-042.md",
-    "line": 525,
-    "extracted_file": "src\\代码清单42-9_ .github_workflows_ci.yml CI 流水线骨架（lint + typecheck + test + build）.yml",
+    "line": 93,
+    "extracted_file": "src\\代码清单42-4_ 案例一 Nginx server 块（教学配置）.conf",
     "source": null
   },
   {
-    "title": "代码清单42-10: src/monitoring/client-errors.ts 客户端错误捕获与 sendBeacon 上报",
-    "lang": "typescript",
+    "title": "代码清单42-5: 案例二 Nginx server 块（教学配置）",
+    "lang": "nginx",
     "chapter_file": "chapter-042.md",
-    "line": 595,
-    "extracted_file": "src\\代码清单42-10_ src_monitoring_client-errors.ts 客户端错误捕获与 sendBeacon 上报.ts",
-    "source": "code/cases/saas-identity-platform-vue/src/monitoring/client-errors.ts"
+    "line": 121,
+    "extracted_file": "src\\代码清单42-5_ 案例二 Nginx server 块（教学配置）.conf",
+    "source": null
   }
 ]

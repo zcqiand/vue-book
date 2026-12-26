@@ -1,0 +1,199 @@
+<script setup lang="ts">
+// @entry M01.F05.I03
+// LoginPage — M01.F05.io（SSO OAuth 2.0 授权码流）纯 orchestrator，镜像 react 仓 /login。
+//
+// 对齐后端真链路模型（2026-08-19 OAuth 2.0 收口）：登录全部委托 saas 身份平台走
+// OAuth 2.0 授权码模式（RFC 6749），lab 后端 confidential client（持 client_secret）。
+// 两分支：
+//   1. URL 带 ?code=&state=（saas 已授权）→ 验 state（防 CSRF）→ POST /api/auth/sso/callback
+//      换 lab 自家 JWT（grant_type=authorization_code，client_secret 仅后端持有，
+//      saas token 不出 lab 后端）→ setSession 进业务页
+//   2. 无回调参数 → 生成 state 存 sessionStorage → GET /api/auth/sso/authorize
+//      （response_type=code, client_id, redirect_uri, state）→ window.location 跳 saas
+// 旧的 ?token= shortcut 已删除：不符合 OAuth 2.0 + 首登缺 refreshToken 必抛错。
+
+import { computed, onMounted, ref, watch } from "vue";
+import { useRoute, useRouter } from "vue-router";
+import { FlaskConical } from "lucide-vue-next";
+import { useAuthStore, setSession } from "@/state/auth";
+import { getApiBaseUrl, getApiMode } from "@/api/backend-config";
+import { env } from "@/lib/env";
+import { authSsoAuthorize, authSsoCallback } from "@/api/endpoints/auth/auth";
+import type { LoginResponse, OAuthGrantType, OAuthResponseType } from "@/api/endpoints/model";
+
+// OAuth 2.0 client_id：契约必填参数，但真 client_id 由 lab 后端 env 权威持有
+// （各后端实现的 env 变量名以其仓内说明为准），
+// 前端传的值会被后端忽略，但 saas authorize 端点会查 oauth_client.client_id ——
+// 2026-09-14 实测库值为字符串 'lab-management'（非 UUID；UUID 行 id 是历史残留，
+// 按 UUID 发起 authorize 必 INVALID_CLIENT）。
+// （2026-08-29 修 prod 401：lab-vue 之前硬编码 "lab" → 改 env 读；与后端实现同款。）
+// ADR-0019：删除 UUID 字面 fallback。dev 期 .env.local 显式声明
+// VITE_SAAS_CLIENT_ID；prod 由 Dockerfile ENV / deploy 脚本注入。
+// 空串视为「显式设空」（测试同源相对 URL 模式），只查 undefined throw。
+const OAUTH_CLIENT_ID = (() => {
+  const v = import.meta.env.VITE_SAAS_CLIENT_ID;
+  if (v === undefined) {
+    throw new Error(
+      "VITE_SAAS_CLIENT_ID env is required (ADR-0019 禁 UUID 字面兜底). " +
+        "Set in .env.local (dev) or Dockerfile ENV (prod).",
+    );
+  }
+  return v;
+})();
+const SSO_STATE_STORAGE_KEY = "lab.sso.state";
+
+// 生成 OAuth 2.0 state 字符串（防 CSRF，RFC 6749 §10.12）。
+function generateOauthState(): string {
+  const bytes = new Uint8Array(32);
+  crypto.getRandomValues(bytes);
+  return btoa(String.fromCharCode(...bytes))
+    .replace(/\+/g, "-")
+    .replace(/\//g, "_")
+    .replace(/=+$/, "");
+}
+
+// 计算 authorize/callback 的 redirect_uri：lab 自己绝对地址的 /login 路径
+function computeRedirectUri(from: string | null): string {
+  const callbackPath = from ? `/login?from=${encodeURIComponent(from)}` : "/login";
+  if (typeof window === "undefined") return callbackPath;
+  return `${window.location.origin}${callbackPath}`;
+}
+
+const auth = useAuthStore();
+const route = useRoute();
+const router = useRouter();
+
+const status = ref("检查登录态…");
+
+const from = computed(() => (typeof route.query.from === "string" ? route.query.from : null));
+
+/** 只允许站内路径，防 open redirect（镜像 react 仓 sanitize-redirect 语义） */
+function sanitizeRedirect(target: string | null): string {
+  if (target && target.startsWith("/") && !target.startsWith("//")) return target;
+  return "/";
+}
+
+// ...（中间略）
+
+const apiMode = getApiMode();
+const baseUrl = getApiBaseUrl();
+const ssoEnabled = true;
+
+// 2026-08-29 修 prod 卡 "检查登录态...":
+// main.ts fire-and-forget hydrateAuth(),onMounted 跑时 auth.authState 可能还是
+// idle → 阶段 2 异步 (authSsoAuthorize) 200 → 跳 saas。但若 hydrateAuth 在
+// onMounted 之后完成,state 变 ANON,LoginPage 不再重新触发 → 用户卡在登录页。
+// 修: 把 SSO 跳转逻譬掐出成函数,onMounted 跑一次 + watch auth.authState
+// 后续 state 变 idle→ANON 时再跑一次 (确保用户最终都会走完 OAuth)。
+let ssoFlowStarted = false;
+async function startSsoFlow(): Promise<void> {
+  if (ssoFlowStarted) return;
+  // 2026-08-29 watch bug fix: ssoFlowStarted = true 推迟到真正进入 anonymous 状态分支前。
+  // 之前在 try 块开头立即设 true,state=idle 时 early return,guard 阻止后续 watch 重试
+  // → 用户卡 '检查登录态...'。修: 把 ssoFlowStarted 设值挪到 anonymous 分支前。
+  const st = auth.authState;
+  // 已登录访问 /login → 直接回业务页
+  if (st.kind === "authenticated") {
+    void router.replace(sanitizeRedirect(from.value));
+    return;
+  }
+  if (!ssoEnabled) {
+    status.value = `当前 backend（${apiMode}）未启用 SSO，请检查 VITE_API_BASE_URL`;
+    return;
+  }
+  if (st.kind !== "anonymous" && st.kind !== "idle") return;
+  ssoFlowStarted = true;
+  try {
+    // 阶段 1：OAuth 2.0 授权码模式（RFC 6749 §4.1）
+    // saas 回跳带 ?code=&state= → 验 state（防 CSRF）→ POST sso/callback 换 lab JWT
+    const code = typeof route.query.code === "string" ? route.query.code : null;
+    const stateParam = typeof route.query.state === "string" ? route.query.state : null;
+    if (code && stateParam) {
+      // 验 state：sessionStorage 存的 vs URL 回跳的必须一致（防 CSRF）
+      const expectedState =
+        typeof window !== "undefined" ? sessionStorage.getItem(SSO_STATE_STORAGE_KEY) : null;
+      if (!expectedState || expectedState !== stateParam) {
+        status.value = "state 校验失败（可能 session 过期或被攻击），请重新登录";
+        sessionStorage.removeItem(SSO_STATE_STORAGE_KEY);
+        return;
+      }
+      // state 验证通过立即清掉（一次性）
+      sessionStorage.removeItem(SSO_STATE_STORAGE_KEY);
+      // 清掉 URL 上的 code/state（防 reload 重复触发阶段 1）
+      const cleanUrl =
+        window.location.pathname +
+        (route.query.from ? `?from=${encodeURIComponent(String(route.query.from))}` : "");
+      window.history.replaceState(null, "", cleanUrl);
+
+      status.value = "拿到 saas code，正在换 token…";
+      try {
+        const resp = await authSsoCallback({
+          grant_type: "authorization_code" satisfies OAuthGrantType,
+          code,
+          redirect_uri: computeRedirectUri(from.value),
+          // RFC 6749 §4.1.4：state 必须回传（shared 契约 SsoCallbackRequest 必填，
+          // 后端验 body.state == HttpOnly cookie 里的签名 state）
+          state: stateParam,
+        });
+        const data = resp.data;
+        if (data.token) {
+          await setSession({
+            accessToken: data.token,
+            user: data.user,
+            tenants: data.tenants,
+            refreshToken: data.refreshToken,
+          });
+          void router.replace(sanitizeRedirect(from.value));
+        } else {
+          status.value = "code 换 token 失败：响应无 token";
+        }
+      } catch (err) {
+        status.value = `code 换 token 失败（${(err as Error).message ?? "unknown"}）`;
+      }
+      return;
+    }
+
+    // 阶段 2：无回调参数 → 调 authorize 让 saas 跳过来
+    status.value = `未登录，正在跳 saas 身份平台（backend=${apiMode}）…`;
+    const fromParam = from.value;
+    const csrfState = generateOauthState();
+    sessionStorage.setItem(SSO_STATE_STORAGE_KEY, csrfState);
+    try {
+      const resp = await authSsoAuthorize({
+        response_type: "code" satisfies OAuthResponseType,
+        client_id: OAUTH_CLIENT_ID,
+        redirect_uri: computeRedirectUri(fromParam),
+        state: csrfState,
+      });
+      const data = resp.data as { authorizeUrl?: string };
+      const url = data?.authorizeUrl;
+      if (url) {
+        window.location.href = url;
+      } else {
+        // ...（中间略）
+      }
+    } catch (err) {
+      status.value = `SSO 跳转失败（${(err as Error).message ?? "unknown"}）`;
+      sessionStorage.removeItem(SSO_STATE_STORAGE_KEY);
+      // 失败后允许重新触发 (清掉 guard)
+      ssoFlowStarted = false;
+    }
+  } catch {
+    // 兜底: 任何未捕获的异常 → 重置 guard 允许下次重试
+    ssoFlowStarted = false;
+    throw new Error("sso flow uncaught");
+  }
+}
+
+onMounted(() => {
+  void startSsoFlow();
+});
+
+// hydrateAuth 完成后状态 idle → ANON 重新触发 (2026-08-29 修 prod 卡 "检查登录态...")
+watch(
+  () => auth.authState.kind,
+  (kind) => {
+    if (kind === "anonymous") void startSsoFlow();
+  },
+);
+</script>
