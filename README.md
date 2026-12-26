@@ -1,51 +1,53 @@
-# Vue从入门到项目实践 - 代码清单
+# Vue from Basics to Project Practice - Code Listings
 
-## 关于本书
+English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Deutsch](README.de.md) | [Español](README.es.md)
 
-《Vue 从入门到项目实践》是一本全程锁定 Vue 3.5.x + TypeScript 5.x 的零基础系统教程：以 Composition API + `<script setup>` 为首选范式，带你从第一行代码走到两个企业级生产项目。工程栈一站式覆盖 Vite 6 构建、Vue Router 4 路由、Pinia 状态管理、Tailwind CSS 4 样式、Vitest + Vue Test Utils 测试与 Nuxt 3 SSR/SSG。
+## About This Book
 
-全书 42 章按四卷展开：基础篇补齐 ES6+ 前置语法并建立响应式心智模型；进阶篇讲透组件、插槽、组合式函数与 TypeScript 集成；综合能力篇覆盖路由、状态选型、表单与测试；项目实战篇完整交付两个相互独立的企业级项目——实验室管理系统（LIMS）与 SaaS 统一身份管理系统，覆盖 SSO 认证、RBAC 权限与流程状态机。Options API 仅作为「对照与旧代码阅读」简要呈现，读者从一开始就站在 Vue 2 停止维护之后的正确范式上。
+*Vue from Basics to Project Practice* is a systematic tutorial for beginners with no prior experience, pinned throughout to Vue 3.5.x + TypeScript 5.x: with the Composition API + `<script setup>` as the preferred paradigm, it takes you from your first line of code to two enterprise-grade production projects. The engineering stack covers everything in one place: Vite 6 for builds, Vue Router 4 for routing, Pinia for state management, Tailwind CSS 4 for styling, Vitest + Vue Test Utils for testing, and Nuxt 3 for SSR/SSG.
 
-如果你有基础 HTML/CSS 和少量 JavaScript 经验，希望系统学习 Vue 并具备独立开发企业级应用的能力，这本书适合你：即将进入前端岗位或正在转行的求职者、需要补齐 Vue 技能的后端与移动端工程师、在校学生与培训学员，以及正在维护 Vue 2 老项目、需要迁移到 Vue 3 的存量开发者。
+The 42 chapters are organized into four parts: the Basics part fills in the ES6+ prerequisite syntax and builds the reactivity mental model; the Advanced part covers components, slots, composables, and TypeScript integration in depth; the Comprehensive Skills part covers routing, state-management selection, forms, and testing; and the Project Practice part fully delivers two independent enterprise-grade projects — a Laboratory Information Management System (LIMS) and a SaaS unified identity management system — covering SSO authentication, RBAC permissions, and process state machines. The Options API is presented only briefly, as a point of comparison and for reading legacy code; readers stand on the right paradigm for the post-maintenance Vue 2 era from the very beginning.
 
-## 本书特点
+If you have basic HTML/CSS and a little JavaScript experience and want to learn Vue systematically and become able to build enterprise-grade applications on your own, this book is for you: job seekers about to enter a frontend role or changing careers, backend and mobile engineers who need to fill in their Vue skills, students and trainees, and existing developers maintaining legacy Vue 2 projects who need to migrate to Vue 3.
 
-**第一，范式迁移导向。** 全程以 Composition API + `<script setup>` 为首选范式，讲清相对 Options API 的取舍，帮读者跳出已停止维护的 Vue 2 旧范式，不在两套写法之间摇摆。
+## What Makes This Book Different
 
-**第二，决策导向。** `ref` vs `reactive`、Pinia vs 组件状态 vs `provide/inject`、`computed` vs `method`、`watch` vs `watchEffect`、CSR vs SSR/Nuxt——每个技术点都配适用场景与选择理由，建立可迁移的选型决策框架。
+**First, paradigm-migration oriented.** The book uses the Composition API + `<script setup>` as the preferred paradigm throughout and explains the trade-offs against the Options API, helping readers break out of the no-longer-maintained Vue 2 paradigm instead of wavering between the two styles.
 
-**第三，TypeScript 全程贯穿。** TypeScript 不是附录式的一章，而是集成之后贯穿后续每一章的代码，`defineProps` 泛型与 `vue-tsc` 类型检查成为日常工程习惯。
+**Second, decision-oriented.** `ref` vs `reactive`, Pinia vs component state vs `provide/inject`, `computed` vs `method`, `watch` vs `watchEffect`, CSR vs SSR/Nuxt — every technical point comes with applicable scenarios and the rationale for choosing it, building a transferable decision-making framework for technology choices.
 
-**第四，双栈对照学习。** 两个企业级项目复用姊妹篇《React 从入门到项目实践》同款的业务需求与接口契约，前端架构与生产级代码复杂度完全对等，可双栈对照学习。
+**Third, TypeScript throughout.** TypeScript is not an appendix-style chapter; once integrated, it runs through the code of every subsequent chapter, with `defineProps` generics and `vue-tsc` type checking becoming everyday engineering habits.
 
-## 案例仓库
+**Fourth, dual-stack comparative learning.** The two enterprise-grade projects reuse the same business requirements and API contracts as its sister volume *React from Basics to Project Practice*, with fully matching frontend architecture and production-grade code complexity, so you can learn by comparing the two stacks side by side.
 
-| 仓库名 | 说明 |
+## Case Repositories
+
+| Repository | Description |
 | :--- | :--- |
-| [lab-management-system-vue](https://github.com/zcqiand/lab-management-system-vue) @ v0.3.40-20260925 | Vue 3.5 + TypeScript 5.7 + Vite 6 工程，Pinia 2 状态管理，@tanstack/vue-query 数据层，orval 生成的 API client，shadcn-vue（Reka UI）+ Tailwind v4 界面 |
-| [saas-identity-platform-vue](https://github.com/zcqiand/saas-identity-platform-vue) @ v0.3.55-20260925 | Vue 3.5 + TypeScript 5.7 + Vite 6 工程，Pinia 2 状态管理，@tanstack/vue-query 数据层，orval（vue-query 插件）生成的 API client，shadcn-vue（Reka UI）+ Tailwind v4 界面 |
+| [lab-management-system-vue](https://github.com/zcqiand/lab-management-system-vue) @ v0.3.40-20260925 | Vue 3.5 + TypeScript 5.7 + Vite 6 project, Pinia 2 for state management, @tanstack/vue-query for the data layer, an orval-generated API client, and a shadcn-vue (Reka UI) + Tailwind v4 interface |
+| [saas-identity-platform-vue](https://github.com/zcqiand/saas-identity-platform-vue) @ v0.3.55-20260925 | Vue 3.5 + TypeScript 5.7 + Vite 6 project, Pinia 2 for state management, @tanstack/vue-query for the data layer, an orval (vue-query plugin) generated API client, and a shadcn-vue (Reka UI) + Tailwind v4 interface |
 
-> 配套案例仓库为独立可跑工程，已冻结 tag，含完整测试与 CI，clone 即跑。
+> The companion case repositories are standalone runnable projects with frozen tags and complete tests and CI — clone and run.
 
-## 代码清单说明
+## About the Code Listings
 
-本书所有代码清单均收录于本目录，对应书稿中「代码清单 N-M」标题块。
+All code listings in the book are collected in this directory, corresponding to the "代码清单 N-M" (Listing N-M) caption blocks in the manuscript.
 
-### 运行环境
+### Environment
 
 ```bash
-# 本仓代码清单为 .vue/.ts 片段，需 Node.js 20 LTS 与 npm；建议用 create-vue 脚手架建工程运行
+# The listings in this repo are .vue/.ts snippets; Node.js 20 LTS and npm are required. Recommended: scaffold a project with the create-vue CLI and run it there
 npm create vue@latest my-app
 cd my-app
 npm install
-# 将本仓 src/ 下对应的代码清单文件复制进 src/ 后，启动开发服务器查看效果
+# Copy the corresponding listing files from this repo's src/ into src/, then start the dev server to see the result
 npm run dev
 ```
 
-### 目录结构
+### Directory Structure
 
 ```
 src/
-├── 代码清单1-* … 代码清单42-*   # 第 1-42 章，共 413 个清单文件（命名「代码清单N-M_ 描述.扩展名」）
-└── extracted_code_manifest.json   # 全部清单索引（title/lang/chapter_file/line/extracted_file/source）
+├── 代码清单1-* … 代码清单42-*   # Chapters 1-42, 413 listing files in total (named 「代码清单N-M_ 描述.扩展名」, i.e. ListingN-M_description.ext)
+└── extracted_code_manifest.json   # Index of all listings (title/lang/chapter_file/line/extracted_file/source)
 ```
